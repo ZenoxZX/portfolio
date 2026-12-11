@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <defs>
-    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#e8956f"/>
-      <stop offset="100%" style="stop-color:#da7756"/>
-    </linearGradient>
-  </defs>
-  <rect width="32" height="32" rx="6" fill="#0d0d0f"/>
-  <text x="16" y="22" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="url(#grad)" text-anchor="middle">A</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1784 841 2024 2024"><rect x="1784" y="841" width="2024" height="2024" rx="380" fill="#0a0a0a"/><path fill="#F2F2F2" fill-rule="evenodd" d="M1971,986 L1971,1184 L2446,1184 L1884,1896 L2557,1896 L2710,1700 L2299,1700 L2861,986 Z M3608,986 L3350,986 L3118,1280 L2906,1019 L2779,1181 L2985,1443 L2631,1896 L2887,1896 L3118,1604 L3350,1896 L3608,1896 L3251,1443 Z"/></svg>
